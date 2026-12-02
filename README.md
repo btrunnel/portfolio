@@ -14,13 +14,7 @@
 
 <!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
 
-| Skill | My level (1–5) |
-| --- | --- |
-| Excel | 4 |
-| Python | 2 |
-| Data visualization | 3 |
-| Machine learning | 2 |
-| Presenting to a team | 4 |
+
 
 ## My projects
 
